@@ -174,3 +174,5 @@ h1, h2, h3, .heading {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* reduced-motion handled above */
